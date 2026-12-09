@@ -85,7 +85,7 @@ Every hyper-parameter is read from the config dictionary, so a YAML file such as
 ```bibtex
 @article{takhnet2026,
   title   = {TaKHNet: Time-aware {KAN}-based Heterogeneous Multimodal Recommendation},
-  author  = {Project Team and Project Team and Project Team and Project Team},
+  author  = {TaKHNet Project Team},
   journal = {Machine Intelligence Research},
   year    = {2026}
 }
@@ -97,7 +97,3 @@ MIT. Use it, modify it, ship it in a product if you like — just keep the copyr
 notice and do not expect a warranty. If this code helps your work, a citation is
 appreciated.
 
-## Contact
-
-Correspondence: Project Team, [affiliation removed], Chinese Academy of
-Sciences ([email removed]).
